@@ -1,17 +1,20 @@
 h1. Winter 2016 Schedule
 
 h3. Week 1:
-Formed teams.
+
+# Formed teams.
 
 h3. Week 2:
-Met with initial teams.
-Blue skying app ideas.
-All hands to discuss communications and process.
-Initialized logistic tools.
+
+# Met with initial teams.
+# Blue skying app ideas.
+# All hands to discuss communications and process.
+# Initialized logistic tools.
 
 h3. Week 3:
-User stories. 
-Scheduling.
+
+# User stories. 
+# Scheduling.
 
 h3. Week 4:
 
