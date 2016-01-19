@@ -1,0 +1,19 @@
+h1. Week 3
+
+h2. Barcode Scanning User Story
+
+h3. 1. Investigate Barcode Scanning APIs
+
+* Austin
+* Sam
+
+h3. 2. Investigate Camera Access Permissions
+
+* Darren C.
+* Giancarlo
+
+h3. 3. Make in android studio activity that has camera button that loads camera to scan a barcode
+
+* Daniel
+* Darren T.
+
