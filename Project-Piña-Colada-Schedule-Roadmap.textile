@@ -18,7 +18,12 @@ h3. Week 3:
 
 h3. Week 4:
 
+# Have an app that opens
+# App is able to scan an object
+
 h3. Week 5:
+
+# Design a intuitive user interface
 
 h3. Week 6:
 
