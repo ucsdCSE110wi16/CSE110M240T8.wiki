@@ -1,3 +1,26 @@
+h1. Week 4
+
+h3. Task 1: Determine Best Barcode Lookup API - Giancarlo, Darren C
+ * How easy is it to use (i.e., what we pass to it, what it gives back)
+ * Free
+ * Logging in as a dev
+ * Latency
+ * Maximum poll frequency
+
+h3. Task 2: Screen for product details (once barcode is scanned) - Sam
+ * Data needs to go somewhere - integrate with API data
+ * Page design
+
+h3. Task 3: Investigate Parse - Daniel
+
+h3. Task 4: Graphics - Darren T
+ * App Icon
+ * Camera Icon
+ * Icon Scheme / Button Bases
+ * User Profile
+ * Base Avatar Design
+ * Fonts
+
 h1. Week 3
 
 h2. Barcode Scanning User Story
