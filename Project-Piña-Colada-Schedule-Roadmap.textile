@@ -36,8 +36,14 @@ h3. Week 7:
 h3. Week 8:
 
 # Allow users to have an account and a profile
+# Add a star rating to reviews
 
 h3. Week 9:
 
+# Allow users to look at previous reviews they have written
+
 h3. Week 10:
+
+# Allow users to mark reviews as helpful/not helpful
+# Allow users to sort the order of the reviews
 
