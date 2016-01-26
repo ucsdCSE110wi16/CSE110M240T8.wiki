@@ -6,10 +6,13 @@ h3. Task 1: Determine Best Barcode Lookup API - Giancarlo, Darren C
  * Logging in as a dev
  * Latency
  * Maximum poll frequency
+ * Note from Austin: The UPC code is stored as a long in ProductInfo.java, it must be a long, barcodes are large
 
 h3. Task 2: Screen for product details (once barcode is scanned) - Sam
  * Data needs to go somewhere - integrate with API data
  * Page design
+ * Note from Austin: the product information page is ready to be designed, use the existing activity_product_info.xml file
+
 
 h3. Task 3: Investigate Parse - Daniel
 
