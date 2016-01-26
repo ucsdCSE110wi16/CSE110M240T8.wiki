@@ -23,13 +23,19 @@ h3. Week 4:
 
 h3. Week 5:
 
-# Design a intuitive user interface
+# Have product information displayed to the user
 
 h3. Week 6:
 
+# Allow users to read reviews
+
 h3. Week 7:
 
+# Allow users to write reviews
+
 h3. Week 8:
+
+# Allow users to have an account and a profile
 
 h3. Week 9:
 
