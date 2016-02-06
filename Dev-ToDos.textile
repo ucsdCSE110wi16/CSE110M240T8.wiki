@@ -1,3 +1,15 @@
+h1. Week 5
+
+h3. Task 1: Get the product info API up and running, ALL
+ * Which API will we use
+ * What information does it provide
+ * Is the documentation sufficient
+
+h3. Task 2: Start creating the basic framework, Sam
+ * Create and implement buttons to go to review pages
+ * Determine how to show written reviews
+ * Think about overall flow of app
+
 h1. Week 4
 
 h3. Task 1: Determine Best Barcode Lookup API - Giancarlo, Darren C
