@@ -23,8 +23,8 @@ h3. Week 4:
 h3. Week 5:
 
 # App is able to scan an object
-    * Locate a barcode within the camera
-    * Retrieve information from barcode (get UPC)
+     Locate a barcode within the camera
+     Retrieve information from barcode (get UPC)
 
 h3. Week 6:
 
