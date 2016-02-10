@@ -1,3 +1,13 @@
+h1. Week 6
+
+h3. Task 1: Product Details API Implemented, All
+
+h3. Task 2: Information from API populates the product info page, Sam
+
+h3. Task 3: Read reviews backend and frontend implemented, All
+* Scroll through reviews
+
+
 h1. Week 5
 
 h3. Task 1: Get the product info API up and running, ALL
