@@ -33,23 +33,26 @@ h3. Week 6:
      -The product name, description and- picture -should be on a single page-
 * Allow users to read reviews
      -After scanning an item, a option to read reviews should be shown-
-     Users should be able to scroll through previous reviews and read what they want
+     Users should be able to scroll through previous reviews and read what they wrote
 
 h3. Week 7:
 
 
 * Allow users to write reviews
-     After scanning an item, a option to write a review should be shown
-     Two fields should be available to the user: title and the review
+     -After scanning an item, a option to write a review should be shown-
+     Two fields should be available to the user: 
+        title
+        -review-
 
 h3. Week 8:
 
-* Allow users to have an account and a profile
+* -Allow users to have an account and a profile
      Users should be able to create a account with an email and password
-     Within their account, users should be able to update their name, location, etc.
+     Within their account-
+* users should be able to update their name, location, etc.
 
 * Add a rating to reviews
-     All reviews that are written should be able to also include a rating (0-5)
+     -All reviews that are written should be able to also include a rating (0-5)-
      When products are scanned, their average rating should be shown
 
 
