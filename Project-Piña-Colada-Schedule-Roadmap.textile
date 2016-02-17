@@ -13,7 +13,7 @@ h3. Week 2:
 
 h3. Week 3:
 
-* -User stories. -
+* -User stories-
 * -Scheduling.-
 
 h3. Week 4:
