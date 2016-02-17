@@ -15,6 +15,10 @@ h3. Redesign product details page
 
 h3. Investigate garbage collected by Walmart API
 
+h3. Speed up product loading
+
+h3. What happens when internet is lost
+
 h1. Week 7
 
 h3. Write review backend and frontend
