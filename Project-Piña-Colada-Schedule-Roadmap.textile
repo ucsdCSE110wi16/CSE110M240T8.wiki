@@ -33,7 +33,6 @@ h3. Week 6:
      -The product name, description and- picture -should be on a single page-
 * Allow users to read reviews
      -After scanning an item, a option to read reviews should be shown-
-     Users should be able to scroll through previous reviews and read what they wrote
 
 h3. Week 7:
 
