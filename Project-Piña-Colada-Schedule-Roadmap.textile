@@ -38,8 +38,8 @@ h3. Week 7:
 
 
 * -Allow users to write reviews-
--     After scanning an item, a option to write a review should be shown--
--     Two fields should be available to the user: title, review--
+-     After scanning an item, a option to write a review should be shown-
+-     Two fields should be available to the user: title, review-
 
 h3. Week 8:
 
