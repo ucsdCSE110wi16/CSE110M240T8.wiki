@@ -48,9 +48,9 @@ h3. Week 8:
      Within their account-
 * users should be able to update their name, location, etc.
 
-* Add a rating to reviews
+* -Add a rating to reviews-
      -All reviews that are written should be able to also include a rating (0-5)-
-     When products are scanned, their average rating should be shown
+     -When products are scanned, their average rating should be shown-
 
 
 h3. Week 9:
