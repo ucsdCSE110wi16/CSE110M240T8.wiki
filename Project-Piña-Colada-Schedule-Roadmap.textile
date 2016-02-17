@@ -31,7 +31,7 @@ h3. Week 6:
 * -App is able to show information on the product-
      -After scanning an item, this information should automatically populate-
      -The product name, description and- picture -should be on a single page-
-* Allow users to read reviews
+* -Allow users to read reviews-
      -After scanning an item, a option to read reviews should be shown-
 
 h3. Week 7:
