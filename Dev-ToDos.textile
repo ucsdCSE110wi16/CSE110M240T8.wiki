@@ -2,7 +2,7 @@ h1. What still needs to be done:
 
 h3. Refactor read reviews to extract user objects for Name
 
-h3. Compiler warnings
+h3. -Compiler warnings-
 
 h3. Add review title to review page
 * Truncate long reviews
