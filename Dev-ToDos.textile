@@ -1,23 +1,41 @@
-h1. What still needs to be done:
+For the remainder of the project, we have split up into two teams:
 
-h3. Refactor read reviews to extract user objects for Name
+Frnt-end Team:
+* Sam
+* Giancarlo
+* Darren C.
+
+Back-end Team:
+* Austin
+* Daniel
+* Darren T.
+
+h1. Week 9
+
+h3. Unit testing - Back-end
+
+h3. User profile screen - Front-end and Back-end
+
+h1. Week 8
+
+h3. Overall UI Enhancements requested by Customer - Front-end
+* https://github.com/ucsdCSE110wi16/CSE110M240T8/issues/7
+
+h3. Refactor read reviews to extract user objects for Name - Back-end (Austin)
 
 h3. -Compiler warnings-
 
-h3. Add review title to review page
+h3. Add review title to review page - Front-end (Darren C.)
 * Truncate long reviews
 
-h3. Unit testing
+h3. Redesign product details page - Front-end
 
-h3. User profile screen
+h3. -Investigate garbage collected by Walmart API-
 
-h3. Redesign product details page
+h3. -Speed up product loading-
 
-h3. Investigate garbage collected by Walmart API
-
-h3. Speed up product loading
-
-h3. What happens when internet is lost
+h3. What happens when internet is lost - Back-end
+* Save review eventually to Parse
 
 h1. Week 7
 
@@ -89,4 +107,3 @@ h3. 3. Make in android studio activity that has camera button that loads camera 
 
 * Daniel
 * Darren T.
-
