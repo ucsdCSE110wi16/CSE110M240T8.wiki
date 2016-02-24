@@ -13,6 +13,7 @@ Back-end Team:
 h1. Week 9
 
 h3. Unit testing - Back-end
+* https://github.com/ucsdCSE110wi16/CSE110M240T8/issues/8
 
 h3. User profile screen - Front-end and Back-end
 
@@ -22,6 +23,8 @@ h3. Overall UI Enhancements requested by Customer - Front-end
 * https://github.com/ucsdCSE110wi16/CSE110M240T8/issues/7
 
 h3. Refactor read reviews to extract user objects for Name - Back-end (Austin)
+
+h3. Duplicate user emails - Back-end (Austin)
 
 h3. -Compiler warnings-
 
