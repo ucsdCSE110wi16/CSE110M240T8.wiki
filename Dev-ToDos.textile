@@ -24,7 +24,8 @@ h3. Overall UI Enhancements requested by Customer - Front-end
 
 h3. Refactor read reviews to extract user objects for Name - Back-end (Austin)
 
-h3. Duplicate user emails - Back-end (Austin)
+h3. -Duplicate user emails - Back-end (Austin)-
+* An exception will be thrown and the user will not be able to register with that email
 
 h3. -Compiler warnings-
 
