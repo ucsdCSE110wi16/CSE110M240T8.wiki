@@ -45,8 +45,7 @@ h3. Week 8:
 
 * -Allow users to have an account and a profile
      Users should be able to create a account with an email and password
-     Within their account-
-* users should be able to update their name, location, etc.
+     Within their account users should be able to update their name, location, etc.-
 
 * -Add a rating to reviews-
      -All reviews that are written should be able to also include a rating (0-5)-
