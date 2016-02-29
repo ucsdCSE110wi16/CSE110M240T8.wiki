@@ -1,6 +1,6 @@
 For the remainder of the project, we have split up into two teams:
 
-Frnt-end Team:
+Front-end Team:
 * Sam
 * Giancarlo
 * Darren C.
@@ -19,7 +19,7 @@ h3. User profile screen - Front-end and Back-end
 
 h1. Week 8
 
-h3. Overall UI Enhancements requested by Customer - Front-end
+h3. -Overall UI Enhancements requested by Customer - Front-end-
 * https://github.com/ucsdCSE110wi16/CSE110M240T8/issues/7
 
 h3. Refactor read reviews to extract user objects for Name - Back-end (Austin)
@@ -29,10 +29,10 @@ h3. -Duplicate user emails - Back-end (Austin)-
 
 h3. -Compiler warnings-
 
-h3. Add review title to review page - Front-end (Darren C.)
+h3. -Add review title to review page - Front-end (Darren C.)-
 * Truncate long reviews
 
-h3. Redesign product details page - Front-end
+h3. -Redesign product details page - Front-end-
 
 h3. -Investigate garbage collected by Walmart API-
 
