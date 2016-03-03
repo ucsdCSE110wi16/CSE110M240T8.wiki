@@ -15,6 +15,9 @@ h1. Week 9
 h3. Unit testing - Back-end
 * https://github.com/ucsdCSE110wi16/CSE110M240T8/issues/8
 
+h3. What happens when internet is lost - Back-end
+* Save review eventually to Parse
+
 h3. User profile screen - Front-end and Back-end
 
 h1. Week 8
@@ -37,9 +40,6 @@ h3. -Redesign product details page - Front-end-
 h3. -Investigate garbage collected by Walmart API-
 
 h3. -Speed up product loading-
-
-h3. What happens when internet is lost - Back-end
-* Save review eventually to Parse
 
 h1. Week 7
 
