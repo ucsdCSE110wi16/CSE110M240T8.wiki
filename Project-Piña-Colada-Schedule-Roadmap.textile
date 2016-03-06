@@ -60,5 +60,9 @@ h3. Week 9:
 
 h3. Week 10:
 
-* Allow users to mark reviews as helpful/not helpful
+* Allow users to mark reviews as helpful/not helpful (Time ran out to complete this)
      In the read reviews screen, and option to do this will be added
+
+* -Major UI Overhaul, make the app look cohesive as one unit-
+     -Update the home page-
+     -All colors, fonts, designs consistent throughout the app-
