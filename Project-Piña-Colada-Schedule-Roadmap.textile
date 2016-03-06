@@ -54,9 +54,9 @@ h3. Week 8:
 
 h3. Week 9:
 
-* Allow users to look at previous reviews they have written
+* -Allow users to look at previous reviews they have written
      Within their profile screen, users should have an option to see all of their reviews
-     Users should also be able to see a list of products they have reviewed (without the reviews)
+     Users should also be able to see a list of products they have reviewed (without the reviews)-
 
 h3. Week 10:
 
