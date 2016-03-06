@@ -62,6 +62,3 @@ h3. Week 10:
 
 * Allow users to mark reviews as helpful/not helpful
      In the read reviews screen, and option to do this will be added
-
-* Allow users to sort the order of the reviews
-     The user should be able to sort by date (ascending and descending) and highest/lowest rated
