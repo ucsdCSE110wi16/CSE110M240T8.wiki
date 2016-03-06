@@ -15,8 +15,8 @@ h1. Week 9
 h3. Unit testing - Back-end
 * https://github.com/ucsdCSE110wi16/CSE110M240T8/issues/8
 
-h3. What happens when internet is lost - Back-end
-* Save review eventually to Parse
+h3. -What happens when internet is lost - Back-end-
+* Save review eventually to Parse - It actually worked out better to check the internet connection
 
 h3. -User profile screen - Front-end and Back-end-
 
