@@ -66,3 +66,7 @@ h3. Week 10:
 * -Major UI Overhaul, make the app look cohesive as one unit-
      -Update the home page-
      -All colors, fonts, designs consistent throughout the app-
+
+* Location not updating on user profile page after info is updated
+* With new user account, under user profile page, list view needs to say “no reviews yet”
+* If no product info available, product info page image should say no image found
